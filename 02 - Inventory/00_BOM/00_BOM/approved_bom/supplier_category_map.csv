@@ -1,6 +1,0 @@
-material_id,supplier_category_id,category_name,source_or_assumption,provenance_tag
-RM_001,SUPCAT_001,Gas supply,generic teaching category; no actual supplier identity,[ASSUMED]
-PKG_001,SUPCAT_002,Packaging converters,generic teaching category; no actual supplier identity,[ASSUMED]
-PKG_002,SUPCAT_002,Packaging converters,generic teaching category; no actual supplier identity,[ASSUMED]
-PKG_003,SUPCAT_003,Industrial thread suppliers,generic teaching category; no actual supplier identity,[ASSUMED]
-CONS_001,SUPCAT_004,Process chemical suppliers,generic teaching category; no actual supplier identity,[ASSUMED]

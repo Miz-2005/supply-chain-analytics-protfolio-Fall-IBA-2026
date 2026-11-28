@@ -1,3 +1,0 @@
-source_id,node_id,name,capacity_t_year,actual_split,provenance_tag,source_or_assumption
-PSRC_001,PNODE_001,Base Plant,975000,,[REAL],E01
-PSRC_002,PNODE_001,EnVen Plant,1300000,,[REAL],E01
