@@ -1,0 +1,11 @@
+KPI,formula,grain,filters_exclusions,decision_use
+Fill rate,fulfilled demand / gross demand,Demand/location/day,Exclude returns from denominator unless explicitly redefined,Service performance; avoid averaging location percentages without weights
+Lost sales,gross demand - fulfilled demand,Demand/location/day,Lost-sales model only; no customer backorder,Service failure exposure
+Inventory turns,annual fulfilled issues / average inventory,SKU/location/year,Use consistent units; for FG use fulfilled demand,Higher turns reduce working capital but can raise service risk
+Days of supply,average inventory / average daily fulfilled issues,SKU/location/year,Undefined if no issues,Cash/service buffer
+Safety stock,Z × sqrt(Lσd² + d̄²σL²),SKU/location policy,Independent demand and lead-time assumption,Protection against variability
+ROP,d̄×L + safety stock,SKU/location policy,"Inventory position trigger, not on-hand-only trigger",When to replenish
+EOQ,sqrt(2DS/H),SKU/location policy,"Ignores capacity, MOQ and service interactions unless adjusted","Economic lot-size reference, not automatic operational optimum"
+On-time delivery,receipts on/before expected date / completed receipts,Supplier/material,Open orders excluded,Supplier reliability
+Average inventory value,average closing stock × unit value,SKU/location/year,Synthetic unit values for teaching model,Working capital proxy
+Stockout days,days with lost sales > 0,SKU/location/year,For FG lost-sales model,Frequency of service failures
