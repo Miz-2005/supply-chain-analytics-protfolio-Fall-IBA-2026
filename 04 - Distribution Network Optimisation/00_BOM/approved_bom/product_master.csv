@@ -1,0 +1,2 @@
+product_id,product_name,company,ticker,production_node_id,finished_uom,net_kg_per_bag,currency,source_or_assumption,provenance_tag
+FG_UREA_50KG,Engro Urea 50 kg bag,Engro Fertilizers Limited,EFERT,PNODE_001,bag,50,PKR,A_PACK; approved teaching SKU,[ASSUMED]

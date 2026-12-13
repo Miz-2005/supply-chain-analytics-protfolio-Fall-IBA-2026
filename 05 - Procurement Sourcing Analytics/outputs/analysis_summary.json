@@ -1,0 +1,19 @@
+{
+  "po_lines": 10000,
+  "committed_pkr": 293402725890.31,
+  "invoiced_net_pkr": 282277396440.44,
+  "paid_pkr": 319063105267.66003,
+  "open_ap_pkr": 10689563151.52,
+  "overdue_ap_pkr": 589509902.53,
+  "leakage_pkr": 14937175.73,
+  "committed_saving_pkr": 2020244645.0099998,
+  "realised_saving_pkr": 2155054831.87,
+  "ppv_pkr": -1269321196.7199998,
+  "otif": 0.8334399658775858,
+  "emergency_share": 0.0878,
+  "compliance": 0.9388297872340425,
+  "ncr": 264,
+  "addressable_pkr": 40970408783.24,
+  "off_contract_premium_pkr": 113527736.80000001,
+  "emergency_premium_pkr": 313010839.31
+}

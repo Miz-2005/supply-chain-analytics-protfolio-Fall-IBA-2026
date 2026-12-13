@@ -1,0 +1,82 @@
+material_id,material_name,category,material_type,uom,std_unit_price,currency,std_unit_price_pkr,import_flag,std_lead_time_days,moq,criticality,sourcing_type,equipment_class,in_bom,provenance,equipment_class_name
+RM_001,"Natural gas (feed, fuel and utility)",GAS,DIRECT_UTILITY,MMBtu,1597.0,PKR,1597.0,0,1,0,A,REGULATED_CONTRACT,,1,ASSUMED,
+PKG_001,"Woven PP bag with PE liner, 50 kg, printed",PACKAGING,PACKAGING,bag,85.0,PKR,85.0,0,21,200000,A,RATE_CONTRACT,,1,ASSUMED,
+PKG_003,Polyester stitching thread,PACKAGING,PACKAGING,kg,1150.0,PKR,1150.0,0,14,500,B,RATE_CONTRACT,,1,ASSUMED,
+CH-prill conditioner,Urea-formaldehyde concentrate prill conditioner (anti-caking),CHEMICALS,DIRECT_MATERIAL,kg,210.0,PKR,210.0,0,21,20000,A,RATE_CONTRACT,,1,ASSUMED,
+CH-MDEA,Activated MDEA solvent make-up (CO2 removal),CHEMICALS,PROCESS_CONSUMABLE,kg,4.6,USD,1288.0,1,75,5000,A,RATE_CONTRACT,,1,ASSUMED,
+CH-AFM,Silicone antifoam,CHEMICALS,PROCESS_CONSUMABLE,kg,1450.0,PKR,1450.0,0,14,200,C,RATE_CONTRACT,,1,ASSUMED,
+CH-WT1,Boiler water oxygen scavenger,CHEMICALS,INDIRECT_CONSUMABLE,kg,920.0,PKR,920.0,0,14,500,B,RATE_CONTRACT,,1,ASSUMED,
+CH-WT2,Cooling-water corrosion inhibitor,CHEMICALS,INDIRECT_CONSUMABLE,kg,780.0,PKR,780.0,0,14,1000,B,RATE_CONTRACT,,1,ASSUMED,
+CH-WT3,Non-oxidising biocide,CHEMICALS,INDIRECT_CONSUMABLE,kg,1300.0,PKR,1300.0,0,14,500,C,RATE_CONTRACT,,1,ASSUMED,
+CH-WT4,Sulphuric acid 98% (pH control),CHEMICALS,INDIRECT_CONSUMABLE,kg,62.0,PKR,62.0,0,7,5000,C,RATE_CONTRACT,,1,ASSUMED,
+CT-REF,Primary reformer nickel catalyst,CATALYST,PROCESS_CONSUMABLE,kg,42.0,USD,11760.0,1,150,1000,A,COMPETITIVE_RFQ,,1,ASSUMED,
+CT-HTS,High-temperature shift catalyst,CATALYST,PROCESS_CONSUMABLE,kg,19.0,USD,5320.0,1,150,1000,A,COMPETITIVE_RFQ,,1,ASSUMED,
+CT-LTS,Low-temperature shift catalyst,CATALYST,PROCESS_CONSUMABLE,kg,28.0,USD,7840.0,1,150,1000,A,COMPETITIVE_RFQ,,1,ASSUMED,
+CT-SYN,Ammonia synthesis catalyst,CATALYST,PROCESS_CONSUMABLE,kg,24.0,USD,6720.0,1,180,1000,A,COMPETITIVE_RFQ,,1,ASSUMED,
+LB-TUR,Turbine oil ISO VG 46,LUBRICANTS,MRO_CONSUMABLE,litre,1050.0,PKR,1050.0,0,14,200,B,RATE_CONTRACT,,1,ASSUMED,
+LB-CMP,Synthetic compressor oil,LUBRICANTS,MRO_CONSUMABLE,litre,2650.0,PKR,2650.0,0,21,200,B,RATE_CONTRACT,,1,ASSUMED,
+LB-GRS,Bearing grease EP2,LUBRICANTS,MRO_CONSUMABLE,kg,1250.0,PKR,1250.0,0,14,50,C,RATE_CONTRACT,,1,ASSUMED,
+UT-OTH,"Purchased power, raw water and effluent charges",UTILITIES,DIRECT_UTILITY,PKR,1.0,PKR,1.0,0,1,0,B,REGULATED_CONTRACT,,1,ASSUMED,
+SP-K101-01,Dry gas seal cartridge (Process air compressor (centrifugal)),MRO_SPARES,MRO_SPARE,each,48000.0,USD,13440000.0,1,120,1,A,SINGLE_SOURCE_OEM,K101,0,ASSUMED,Process air compressor (centrifugal)
+SP-K101-02,Journal bearing set (Process air compressor (centrifugal)),MRO_SPARES,MRO_SPARE,each,6800.0,USD,1904000.0,1,90,1,A,SINGLE_SOURCE_OEM,K101,0,ASSUMED,Process air compressor (centrifugal)
+SP-K101-03,Inlet air filter elements (Process air compressor (centrifugal)),MRO_SPARES,MRO_SPARE,each,38000.0,PKR,38000.0,0,21,1,B,COMPETITIVE_RFQ,K101,0,ASSUMED,Process air compressor (centrifugal)
+SP-K102-01,Dry gas seal cartridge (Synthesis gas compressor),MRO_SPARES,MRO_SPARE,each,52000.0,USD,14560000.0,1,120,1,A,SINGLE_SOURCE_OEM,K102,0,ASSUMED,Synthesis gas compressor
+SP-K102-02,Thrust bearing assembly (Synthesis gas compressor),MRO_SPARES,MRO_SPARE,each,9500.0,USD,2660000.0,1,90,1,A,SINGLE_SOURCE_OEM,K102,0,ASSUMED,Synthesis gas compressor
+SP-K102-03,Labyrinth seal set (Synthesis gas compressor),MRO_SPARES,MRO_SPARE,each,7200.0,EUR,2177280.0,1,100,1,A,SINGLE_SOURCE_OEM,K102,0,ASSUMED,Synthesis gas compressor
+SP-K102-04,Vibration probe and transmitter (Synthesis gas compressor),MRO_SPARES,MRO_SPARE,each,2300.0,USD,644000.0,1,60,1,B,COMPETITIVE_RFQ,K102,0,ASSUMED,Synthesis gas compressor
+SP-K103-01,Dry gas seal cartridge (CO2 compressor),MRO_SPARES,MRO_SPARE,each,44000.0,USD,12320000.0,1,120,1,A,SINGLE_SOURCE_OEM,K103,0,ASSUMED,CO2 compressor
+SP-K103-02,Interstage cooler tube bundle (CO2 compressor),MRO_SPARES,MRO_SPARE,each,4200000.0,PKR,4200000.0,0,75,1,A,COMPETITIVE_RFQ,K103,0,ASSUMED,CO2 compressor
+SP-K103-03,Coupling diaphragm pack (CO2 compressor),MRO_SPARES,MRO_SPARE,each,5600.0,EUR,1693440.0,1,90,1,B,COMPETITIVE_RFQ,K103,0,ASSUMED,CO2 compressor
+SP-K104-01,Mechanical seal (Ammonia refrigeration compressor),MRO_SPARES,MRO_SPARE,each,7900.0,USD,2212000.0,1,90,1,A,SINGLE_SOURCE_OEM,K104,0,ASSUMED,Ammonia refrigeration compressor
+SP-K104-02,Suction valve assembly (Ammonia refrigeration compressor),MRO_SPARES,MRO_SPARE,each,3400.0,EUR,1028160.0,1,75,1,B,COMPETITIVE_RFQ,K104,0,ASSUMED,Ammonia refrigeration compressor
+SP-H101-01,Reformer catalyst tube (HP alloy) (Primary reformer),MRO_SPARES,MRO_SPARE,each,21000.0,EUR,6350400.0,1,180,1,A,SINGLE_SOURCE_OEM,H101,0,ASSUMED,Primary reformer
+SP-H101-02,Burner tip set (Primary reformer),MRO_SPARES,MRO_SPARE,each,1900.0,USD,532000.0,1,75,1,B,COMPETITIVE_RFQ,H101,0,ASSUMED,Primary reformer
+SP-H101-03,Refractory castable (Primary reformer),MRO_SPARES,MRO_SPARE,kg,410.0,PKR,410.0,0,30,1,B,COMPETITIVE_RFQ,H101,0,ASSUMED,Primary reformer
+SP-R103-01,Converter internals gasket kit (Ammonia converter),MRO_SPARES,MRO_SPARE,each,4100.0,USD,1148000.0,1,120,1,A,SINGLE_SOURCE_OEM,R103,0,ASSUMED,Ammonia converter
+SP-R103-02,Thermocouple assembly (Ammonia converter),MRO_SPARES,MRO_SPARE,each,950.0,USD,266000.0,1,45,1,B,COMPETITIVE_RFQ,R103,0,ASSUMED,Ammonia converter
+SP-C101-01,Structured packing module (CO2 absorber and stripper (MDEA)),MRO_SPARES,MRO_SPARE,each,8800.0,EUR,2661120.0,1,120,1,B,COMPETITIVE_RFQ,C101,0,ASSUMED,CO2 absorber and stripper (MDEA)
+SP-C101-02,Lean solution pump mechanical seal (CO2 absorber and stripper (MDEA)),MRO_SPARES,MRO_SPARE,each,3300.0,USD,924000.0,1,60,1,A,SINGLE_SOURCE_OEM,C101,0,ASSUMED,CO2 absorber and stripper (MDEA)
+SP-R201-01,HP stripper ferrule set (Urea reactor and HP stripper),MRO_SPARES,MRO_SPARE,each,6400.0,EUR,1935360.0,1,150,1,A,SINGLE_SOURCE_OEM,R201,0,ASSUMED,Urea reactor and HP stripper
+SP-R201-02,Liner leak detection kit (Urea reactor and HP stripper),MRO_SPARES,MRO_SPARE,each,1200.0,USD,336000.0,1,60,1,B,COMPETITIVE_RFQ,R201,0,ASSUMED,Urea reactor and HP stripper
+SP-R201-03,HP carbamate pump plunger (Urea reactor and HP stripper),MRO_SPARES,MRO_SPARE,each,5700.0,USD,1596000.0,1,90,1,A,SINGLE_SOURCE_OEM,R201,0,ASSUMED,Urea reactor and HP stripper
+SP-P201-01,Plunger packing set (HP ammonia pumps),MRO_SPARES,MRO_SPARE,each,1650.0,USD,462000.0,1,60,1,A,SINGLE_SOURCE_OEM,P201,0,ASSUMED,HP ammonia pumps
+SP-P201-02,Check valve kit (HP ammonia pumps),MRO_SPARES,MRO_SPARE,each,2100.0,USD,588000.0,1,60,1,A,SINGLE_SOURCE_OEM,P201,0,ASSUMED,HP ammonia pumps
+SP-T301-01,Prilling bucket assembly (Prill tower or granulator),MRO_SPARES,MRO_SPARE,each,9600.0,EUR,2903040.0,1,120,1,A,SINGLE_SOURCE_OEM,T301,0,ASSUMED,Prill tower
+SP-T301-02,Scrubber nozzle set (Prill tower or granulator),MRO_SPARES,MRO_SPARE,each,185000.0,PKR,185000.0,0,30,1,B,COMPETITIVE_RFQ,T301,0,ASSUMED,Prill tower
+SP-T301-03,Fluid-bed blower bearing (Prill tower or granulator),MRO_SPARES,MRO_SPARE,each,240000.0,PKR,240000.0,0,30,1,B,COMPETITIVE_RFQ,T301,0,ASSUMED,Prill tower
+SP-B101-01,"Boiler tube (seamless, alloy) (Boilers and waste-heat boilers)",MRO_SPARES,MRO_SPARE,each,68000.0,PKR,68000.0,0,45,1,A,COMPETITIVE_RFQ,B101,0,ASSUMED,Boilers and waste-heat boilers
+SP-B101-02,Safety valve (Boilers and waste-heat boilers),MRO_SPARES,MRO_SPARE,each,3800.0,USD,1064000.0,1,75,1,A,SINGLE_SOURCE_OEM,B101,0,ASSUMED,Boilers and waste-heat boilers
+SP-B101-03,Feedwater pump mechanical seal (Boilers and waste-heat boilers),MRO_SPARES,MRO_SPARE,each,420000.0,PKR,420000.0,0,30,1,B,COMPETITIVE_RFQ,B101,0,ASSUMED,Boilers and waste-heat boilers
+SP-G101-01,Combustion liner (Gas turbine generator),MRO_SPARES,MRO_SPARE,each,26000.0,USD,7280000.0,1,150,1,A,SINGLE_SOURCE_OEM,G101,0,ASSUMED,Gas turbine generator
+SP-G101-02,Fuel nozzle set (Gas turbine generator),MRO_SPARES,MRO_SPARE,each,11500.0,USD,3220000.0,1,120,1,A,SINGLE_SOURCE_OEM,G101,0,ASSUMED,Gas turbine generator
+SP-G101-03,Air intake filter set (Gas turbine generator),MRO_SPARES,MRO_SPARE,each,95000.0,PKR,95000.0,0,21,1,B,COMPETITIVE_RFQ,G101,0,ASSUMED,Gas turbine generator
+SP-CT101-01,Fill pack module (Cooling tower),MRO_SPARES,MRO_SPARE,each,145000.0,PKR,145000.0,0,30,1,C,COMPETITIVE_RFQ,CT101,0,ASSUMED,Cooling tower
+SP-CT101-02,Fan gearbox bearing (Cooling tower),MRO_SPARES,MRO_SPARE,each,160000.0,PKR,160000.0,0,30,1,B,COMPETITIVE_RFQ,CT101,0,ASSUMED,Cooling tower
+SP-CT101-03,Drift eliminator section (Cooling tower),MRO_SPARES,MRO_SPARE,each,52000.0,PKR,52000.0,0,21,1,C,COMPETITIVE_RFQ,CT101,0,ASSUMED,Cooling tower
+SP-BG401-01,Sewing head (Bagging and stitching line),MRO_SPARES,MRO_SPARE,each,4900.0,EUR,1481760.0,1,75,1,A,SINGLE_SOURCE_OEM,BG401,0,ASSUMED,Bagging and stitching line
+SP-BG401-02,Sewing needles (box of 100) (Bagging and stitching line),MRO_SPARES,MRO_SPARE,each,9500.0,PKR,9500.0,0,7,1,B,COMPETITIVE_RFQ,BG401,0,ASSUMED,Bagging and stitching line
+SP-BG401-03,Weigh scale load cell (Bagging and stitching line),MRO_SPARES,MRO_SPARE,each,1450.0,USD,406000.0,1,60,1,A,SINGLE_SOURCE_OEM,BG401,0,ASSUMED,Bagging and stitching line
+SP-BG401-04,Pneumatic cylinder (Bagging and stitching line),MRO_SPARES,MRO_SPARE,each,72000.0,PKR,72000.0,0,14,1,C,COMPETITIVE_RFQ,BG401,0,ASSUMED,Bagging and stitching line
+SP-CV401-01,Conveyor belt (per metre) (Product conveyors),MRO_SPARES,MRO_SPARE,metre,21000.0,PKR,21000.0,0,21,1,B,COMPETITIVE_RFQ,CV401,0,ASSUMED,Product conveyors
+SP-CV401-02,Idler roller (Product conveyors),MRO_SPARES,MRO_SPARE,each,6800.0,PKR,6800.0,0,14,1,C,COMPETITIVE_RFQ,CV401,0,ASSUMED,Product conveyors
+SP-CV401-03,Gearbox bearing set (Product conveyors),MRO_SPARES,MRO_SPARE,each,118000.0,PKR,118000.0,0,21,1,B,COMPETITIVE_RFQ,CV401,0,ASSUMED,Product conveyors
+SP-IN001-01,Pressure transmitter (Plant instrumentation (DCS field devices)),MRO_SPARES,MRO_SPARE,each,1250.0,USD,350000.0,1,60,1,B,COMPETITIVE_RFQ,IN001,0,ASSUMED,Plant instrumentation (DCS field devices)
+SP-IN001-02,Control valve positioner (Plant instrumentation (DCS field devices)),MRO_SPARES,MRO_SPARE,each,1900.0,USD,532000.0,1,60,1,B,COMPETITIVE_RFQ,IN001,0,ASSUMED,Plant instrumentation (DCS field devices)
+SP-IN001-03,I/O card (Plant instrumentation (DCS field devices)),MRO_SPARES,MRO_SPARE,each,2700.0,USD,756000.0,1,75,1,A,SINGLE_SOURCE_OEM,IN001,0,ASSUMED,Plant instrumentation (DCS field devices)
+GN-01,Spiral-wound gasket (assorted),GENERAL_MRO,MRO_CONSUMABLE,each,4800.0,PKR,4800.0,0,14,1,C,COMPETITIVE_RFQ,,0,ASSUMED,
+GN-02,High-tensile bolts and nuts set,GENERAL_MRO,MRO_CONSUMABLE,each,12500.0,PKR,12500.0,0,14,1,C,COMPETITIVE_RFQ,,0,ASSUMED,
+GN-03,Stainless steel pipe (per metre),GENERAL_MRO,MRO_CONSUMABLE,metre,9800.0,PKR,9800.0,0,21,1,C,COMPETITIVE_RFQ,,0,ASSUMED,
+GN-04,Gate valve 4 inch,GENERAL_MRO,MRO_CONSUMABLE,each,96000.0,PKR,96000.0,0,21,1,B,COMPETITIVE_RFQ,,0,ASSUMED,
+GN-05,Safety helmets and PPE kit,GENERAL_MRO,MRO_CONSUMABLE,each,6200.0,PKR,6200.0,0,7,1,C,COMPETITIVE_RFQ,,0,ASSUMED,
+GN-06,Welding electrodes (kg),GENERAL_MRO,MRO_CONSUMABLE,kg,1150.0,PKR,1150.0,0,7,1,C,COMPETITIVE_RFQ,,0,ASSUMED,
+GN-07,Electric motor 75 kW,GENERAL_MRO,MRO_CONSUMABLE,each,1450000.0,PKR,1450000.0,0,45,1,B,COMPETITIVE_RFQ,,0,ASSUMED,
+GN-08,Variable frequency drive 75 kW,GENERAL_MRO,MRO_CONSUMABLE,each,6900.0,USD,1932000.0,1,60,1,B,COMPETITIVE_RFQ,,0,ASSUMED,
+GN-09,Laboratory reagents kit,GENERAL_MRO,MRO_CONSUMABLE,each,58000.0,PKR,58000.0,0,14,1,C,COMPETITIVE_RFQ,,0,ASSUMED,
+GN-10,Fire extinguisher refill,GENERAL_MRO,MRO_CONSUMABLE,each,3900.0,PKR,3900.0,0,7,1,C,COMPETITIVE_RFQ,,0,ASSUMED,
+SV-TAR,Turnaround mechanical services,SERVICES,OUTSOURCED_SERVICE,man-day,38000.0,PKR,38000.0,0,10,1,B,COMPETITIVE_RFQ,,0,ASSUMED,
+SV-INS,Third-party inspection (NDT),SERVICES,OUTSOURCED_SERVICE,job,420000.0,PKR,420000.0,0,10,1,B,COMPETITIVE_RFQ,,0,ASSUMED,
+SV-CAL,Instrument calibration,SERVICES,OUTSOURCED_SERVICE,job,95000.0,PKR,95000.0,0,10,1,B,COMPETITIVE_RFQ,,0,ASSUMED,
+SV-SCF,Scaffolding services,SERVICES,OUTSOURCED_SERVICE,man-day,9500.0,PKR,9500.0,0,10,1,B,COMPETITIVE_RFQ,,0,ASSUMED,
+SV-CLN,Industrial cleaning (hydro-jetting),SERVICES,OUTSOURCED_SERVICE,job,310000.0,PKR,310000.0,0,10,1,B,COMPETITIVE_RFQ,,0,ASSUMED,
+SV-TRN,Equipment transport and rigging,SERVICES,OUTSOURCED_SERVICE,job,680000.0,PKR,680000.0,0,10,1,B,COMPETITIVE_RFQ,,0,ASSUMED,
+SV-IT,IT and DCS support,SERVICES,OUTSOURCED_SERVICE,month,1150000.0,PKR,1150000.0,0,10,1,B,COMPETITIVE_RFQ,,0,ASSUMED,

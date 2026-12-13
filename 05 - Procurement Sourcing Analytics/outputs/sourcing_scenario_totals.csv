@@ -1,0 +1,25 @@
+scenario_id,scenario,plan,total_cost_pkr,extra_failure_cost_pkr,urea_t_at_risk
+S0,Base case,As-is shares,8567059808.484837,0.0,0.0
+S0,Base case,Lowest-cost shares,8508360282.174541,0.0,0.0
+S0,Base case,Recommended shares,8616186266.248955,0.0,0.0
+S0,Base case,Re-optimised for scenario,8508360282.174541,0.0,0.0
+S1,Supplier failure (largest current supplier out for 3 months),As-is shares,8694689702.077179,127629893.59234276,0.0
+S1,Supplier failure (largest current supplier out for 3 months),Lowest-cost shares,8632547467.761593,124187185.58705282,0.0
+S1,Supplier failure (largest current supplier out for 3 months),Recommended shares,8715145069.005352,98958802.7563955,0.0
+S1,Supplier failure (largest current supplier out for 3 months),Re-optimised for scenario,8632547467.761593,124187185.58705282,0.0
+S2,FX +15%,As-is shares,9152850182.665726,0.0,0.0
+S2,FX +15%,Lowest-cost shares,9200934248.581171,0.0,0.0
+S2,FX +15%,Recommended shares,9067009527.354485,0.0,0.0
+S2,FX +15%,Re-optimised for scenario,8900595374.236279,0.0,0.0
+S3,Material cost +12%,As-is shares,9595106985.503017,0.0,0.0
+S3,Material cost +12%,Lowest-cost shares,9529363516.035488,0.0,0.0
+S3,Material cost +12%,Recommended shares,9650128618.198832,0.0,0.0
+S3,Material cost +12%,Re-optimised for scenario,9529363516.035488,0.0,0.0
+S4,Defect rate doubles,As-is shares,8586070444.775102,0.0,0.0
+S4,Defect rate doubles,Lowest-cost shares,8528226285.94427,0.0,0.0
+S4,Defect rate doubles,Recommended shares,8650513632.67263,0.0,0.0
+S4,Defect rate doubles,Re-optimised for scenario,8528226285.94427,0.0,0.0
+S5,Promised lead time +25%,As-is shares,8688822007.357063,0.0,0.0
+S5,Promised lead time +25%,Lowest-cost shares,8638560261.620693,0.0,0.0
+S5,Promised lead time +25%,Recommended shares,8725016848.14595,0.0,0.0
+S5,Promised lead time +25%,Re-optimised for scenario,8638560261.620693,0.0,0.0

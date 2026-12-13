@@ -38,7 +38,8 @@ Seed: **42**.
 - `excel/EFERT_EngroUrea_Network_Model.xlsx`: management workbook and dashboards
 - `dashboards/`: dashboard PNG exports
 - `docs/`: evidence, data dictionary, KPI catalogue, formulation, results, limitations and AI-use log
-- `Management_Recommendation.docx`: 1–2 page management recommendation
+- `reports/Management_Recommendation.docx`, `reports/Management_Recommendation.pdf`: 1–2 page management recommendation
+- `submission/SUBMISSION_CHECKLIST.md`, `submission/FINAL_FILE_MANIFEST.csv`: submission checklist and file manifest
 
 ## GitHub
 https://github.com/Miz-2005/supply-chain-analytics-protfolio-Fall-IBA-2026

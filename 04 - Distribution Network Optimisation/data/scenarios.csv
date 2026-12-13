@@ -1,0 +1,7 @@
+scenario_id,scenario,fuel_index,demand_multiplier,outage_plant,annual_capacity_loss_share,closed_dc,freight_discount_active,provenance
+S0,Base case,1.0,1.0,,0.0,,0,ASSUMED (set by assignment brief)
+S1,Fuel +15%,1.15,1.0,,0.0,,0,ASSUMED (set by assignment brief)
+S2,Demand +20%,1.0,1.2,,0.0,,0,ASSUMED (set by assignment brief)
+S3,"Plant outage: Daharki, 3 months",1.0,1.0,P1,0.25,,0,ASSUMED (set by assignment brief)
+S4,One DC unavailable,1.0,1.0,,0.0,BUSIEST_COMMON_DC,0,ASSUMED (set by assignment brief)
+S5,Volume-based freight discount,1.0,1.0,,0.0,,1,ASSUMED (set by assignment brief)

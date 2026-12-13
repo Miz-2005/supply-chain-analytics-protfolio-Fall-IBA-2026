@@ -1,0 +1,10 @@
+process_input_link_id,process_id,material_id,flow_role,rate_uom,low_value,base_value,high_value,cost_additive,source_or_assumption,notes,provenance_tag
+PIL_001,PROC_001,RM_001,aggregate input,MMBtu/gross t,21,25,30,no,RM_001_RATE,"Aggregate gross urea basis; stage is reference only, not exclusive consumption location",[ASSUMED]
+PIL_002,PROC_005,SFG_002,memo,t/gross t,0.565,0.575,0.59,no,SFG_002_RATE,"Aggregate gross urea basis; stage is reference only, not exclusive consumption location",[ASSUMED]
+PIL_003,PROC_004,SFG_003,memo,t/gross t,0.73,0.75,0.78,no,SFG_003_RATE,"Aggregate gross urea basis; stage is reference only, not exclusive consumption location",[ASSUMED]
+PIL_004,PROC_007,CONS_001,consumable,kg/gross t,0,0.3,1,no,CONS_001_RATE,"Aggregate gross urea basis; stage is reference only, not exclusive consumption location",[ASSUMED]
+PIL_005,PROC_006,UTIL_001,utility placeholder,kWh/gross t,,,,no,utility rate and allocation TBD,"Aggregate gross urea basis; stage is reference only, not exclusive consumption location",[ASSUMED]
+PIL_006,PROC_006,UTIL_002,utility placeholder,t/gross t,,,,no,utility rate and allocation TBD,"Aggregate gross urea basis; stage is reference only, not exclusive consumption location",[ASSUMED]
+PIL_007,PROC_006,UTIL_003,utility placeholder,m3/gross t,,,,no,utility rate and allocation TBD,"Aggregate gross urea basis; stage is reference only, not exclusive consumption location",[ASSUMED]
+PIL_008,PROC_006,UTIL_004,utility placeholder,m3/gross t,,,,no,utility rate and allocation TBD,"Aggregate gross urea basis; stage is reference only, not exclusive consumption location",[ASSUMED]
+PIL_009,PROC_006,UTIL_005,utility placeholder,Nm3/gross t,,,,no,utility rate and allocation TBD,"Aggregate gross urea basis; stage is reference only, not exclusive consumption location",[ASSUMED]

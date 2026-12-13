@@ -15,11 +15,11 @@ The preferred **controlled regional policy candidate** is a **98% service-level 
 
 ## Files to open first
 
-1. `EFERT_Inventory_Analytics_Workbook_FINAL.xlsx` — main Excel analysis and three dashboards.
-2. `EFERT_Inventory_Management_Recommendation.docx` — 1–2 page management recommendation.
-3. `Dashboard_Inventory_Manager.png`, `Dashboard_COO.png`, `Dashboard_CEO.png` — dashboard exports.
+1. `excel/EFERT_Inventory_Analytics_Workbook_FINAL.xlsx` — main Excel analysis and three dashboards.
+2. `docs/EFERT_Inventory_Management_Recommendation.docx` — 1–2 page management recommendation.
+3. `dashboards/Dashboard_Inventory_Manager.png`, `dashboards/Dashboard_COO.png`, `dashboards/Dashboard_CEO.png` — dashboard exports.
 4. `00_BOM/BOM_PROMPT_AND_APPROVAL.md` — BOM prompt, review, correction and approval record.
-5. `EFERT_Validation_and_Audit.zip` — detailed validation, independent checks, analytics and AI-correction evidence.
+5. `validation/EFERT_Validation_and_Audit.zip` — detailed validation, independent checks, analytics and AI-correction evidence.
 
 ## Compact repository structure
 
@@ -28,23 +28,29 @@ The preferred **controlled regional policy candidate** is a **98% service-level 
 ├── 00_BOM/
 │   ├── BOM_v1.0.zip
 │   └── BOM_PROMPT_AND_APPROVAL.md
+├── src/
+│   ├── inventory_generator.py
+│   ├── reproduce.py
+│   └── package_submission.py
+├── data/
+│   ├── DATA_DICTIONARY.csv
+│   ├── KPI_CATALOGUE.csv
+│   ├── SAMPLE_SYNTHETIC_DATA.csv
+│   ├── dashboard_fact_2026.csv
+│   └── EFERT_Project_Data.zip
+├── excel/
+│   └── EFERT_Inventory_Analytics_Workbook_FINAL.xlsx
+├── dashboards/
+│   ├── Dashboard_Inventory_Manager.png
+│   ├── Dashboard_COO.png
+│   └── Dashboard_CEO.png
+├── docs/
+│   ├── EFERT_Inventory_Management_Recommendation.docx
+│   └── POWER_QUERY_WORKFLOW.md
+├── validation/
+│   └── EFERT_Validation_and_Audit.zip
 ├── README.md
-├── requirements.txt
-├── inventory_generator.py
-├── reproduce.py
-├── package_submission.py
-├── DATA_DICTIONARY.csv
-├── KPI_CATALOGUE.csv
-├── SAMPLE_SYNTHETIC_DATA.csv
-├── dashboard_fact_2026.csv
-├── POWER_QUERY_WORKFLOW.md
-├── EFERT_Project_Data.zip
-├── EFERT_Validation_and_Audit.zip
-├── EFERT_Inventory_Analytics_Workbook_FINAL.xlsx
-├── EFERT_Inventory_Management_Recommendation.docx
-├── Dashboard_Inventory_Manager.png
-├── Dashboard_COO.png
-└── Dashboard_CEO.png
+└── requirements.txt
 ```
 
 This keeps the repository readable while leaving the detailed relational CSVs and validation outputs available inside the two support archives.
@@ -71,7 +77,7 @@ From this folder:
 
 ```bash
 python -m pip install -r requirements.txt
-python reproduce.py
+python src/reproduce.py
 ```
 
 `reproduce.py` extracts the approved BOM into a temporary workspace, runs the seed-42 generator twice, verifies deterministic generated CSV bytes, checks the 73 generator integrity tests plus determinism and BOM preservation (75 total checks), checks 16 realism tests, and confirms that the approved BOM remains unchanged.

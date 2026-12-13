@@ -1,0 +1,7 @@
+dc_id,dc_name,fixed_monthly_pkr,handling_pkr_t,storage_capacity_t,throughput_capacity_t_yr,annualised_opening_cost_pkr,as_is_open,opening_decision,holding_pkr_per_t_throughput,provenance
+D1,Sukkur,9000000,330,30000,420000,0,1,MILP binary,142.84,ASSUMED
+D2,Multan,13000000,350,55000,750000,0,1,MILP binary,143.42,ASSUMED
+D3,Faisalabad,13500000,360,50000,650000,0,1,MILP binary,160.47,ASSUMED
+D4,Sheikhupura,14500000,380,50000,650000,0,1,MILP binary,178.23,ASSUMED
+D5,Sahiwal,11500000,340,50000,650000,42000000,0,MILP binary,176.58,ASSUMED
+D6,Nowshera,9500000,370,28000,380000,36000000,0,MILP binary,179.58,ASSUMED

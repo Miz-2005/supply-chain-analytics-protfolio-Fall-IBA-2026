@@ -1,0 +1,8 @@
+assumption,parameter,base_value,low_value,high_value,saving_low_pkr,saving_high_pkr,swing_pkr,rank
+Exchange rate for imports (multiplier),fx,1.0,0.9,1.15,-136825303.50437927,88426246.99601555,225251550.50039482,1
+Local supplier prices (multiplier),local_price,1.0,0.95,1.1,661860.961069107,-141497771.83480263,142159632.79587173,2
+Late-delivery cost (x price),late_cost,0.15,0.05,0.3,-83893713.60850143,9028862.152198792,92922575.76070023,3
+Cost of a defective unit (x price),defect_cost,1.5,1.0,2.5,-41619106.59308338,-56935836.72649288,15316730.1334095,4
+Supplier failure probability (multiplier),fail,1.0,0.5,2.0,-48996958.38301182,-42180133.14664078,6816825.23637104,5
+Holding rate,hold,0.18,0.12,0.24,-48537024.462016106,-44912342.14643097,3624682.3155851364,6
+Shortage cost per tonne of urea (PKR),margin,25000.0,15000.0,40000.0,-46724683.30422115,-46724683.30422115,0.0,7

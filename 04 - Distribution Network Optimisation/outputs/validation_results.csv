@@ -1,0 +1,31 @@
+id,group,test,result,detail
+V01,Keys,Shipment IDs unique,PASS,"18,665 rows"
+V02,Keys,"At least 15,000 shipment rows",PASS,"18,665 rows"
+V03,Keys,No duplicate rows ignoring ID,PASS,0 duplicates expected
+V04,Keys,Lane/node/zone-month keys unique,PASS,"120 lanes, 21 nodes, 312 zone-months"
+V05,Foreign keys,Every shipment lane exists,PASS,orphans=0
+V06,Foreign keys,Every lane endpoint is a node,PASS,both ends checked
+V07,Foreign keys,Every lane has one freight rate,PASS,120 rates
+V08,Dates,24 complete months,PASS,2024-01 to 2025-12
+V09,Dates,Dispatch before promised,PASS,all rows
+V10,Dates,Delivered on/after dispatch,PASS,closed rows
+V11,Missing values,Open shipment blanks preserved,PASS,89 open rows
+V12,Units,Bags x 0.05 = tonnes,PASS,max diff 0.0000 t
+V13,Units,Positive quantities and ordered >= shipped,PASS,all rows
+V14,Units,Truck capacity not exceeded,PASS,all rows
+V15,Reconciliation,2024 final-leg tonnes = Engro public sales anchor,PASS,"2,033,000.0 vs 2,033,000 t"
+V16,Reconciliation,2025 final-leg tonnes = Engro public sales anchor,PASS,"2,314,000.0 vs 2,314,000 t"
+V17,Reconciliation,Final-leg tonnes = fulfilled demand,PASS,312 zone-months
+V18,Reconciliation,Ordered tonnes = unconstrained demand,PASS,312 zone-months
+V19,Reconciliation,Seasonality averages 1.0 each year,PASS,2024 and 2025
+V20,Stock,DC stock rolls forward,PASS,every DC-month
+V21,Stock,DC stock within capacity,PASS,"min 2,585 t"
+V22,Freight,Synthetic freight within 10% of rate card,PASS,max deviation 8.2%
+V23,Model,Enumerated location-allocation optimum equals reported optimum,PASS,D2 D3 D6
+V24,Model,DC flow balance <0.1t,PASS,max 0.000000 t
+V25,Model,Seven cost lines reconcile,PASS,all base plans
+V26,Model,Base optimised plans meet service floor,PASS,floor 90.6%
+V27,Model,Demand +20% and plant outage report infeasibility without recourse,PASS,S2/S3
+V28,Model,Required five scenarios present,PASS,"S0,S1,S2,S3,S4,S5"
+V29,Reproducibility,Seed 42 rebuild gives identical CSVs,PASS,15 files by SHA-256
+V30,Hand checks,Three independent calculations match,PASS,3 of 3

@@ -1,0 +1,4 @@
+check,working,hand_result,model_result,unit,difference,checked_by,status
+"1. Direct road rate, Daharki to Bahawalpur",haversine x 1.30=320.7 km; 900 + 7.6 x km,3337.3199999999997,3337.32,PKR/t,-4.547473508864641e-13,Independent recalculation,PASS
+"2. Safety stock, Nowshera DC",1.645 x sigma_daily x sqrt(2.771+7),983.6,983.6,t,0.0,Independent recalculation,PASS
+3. Cost premium of service-improved network,recommended total - as-is total,1.0361954084020386,1.0361954084020386,PKR bn,0.0,Independent recalculation,PASS

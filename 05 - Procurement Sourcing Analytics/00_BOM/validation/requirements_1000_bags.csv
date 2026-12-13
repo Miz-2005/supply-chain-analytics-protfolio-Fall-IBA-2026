@@ -1,0 +1,5 @@
+component_id,configuration,uom,net,gross,loss_or_reject_allowance,rounded_planning_quantity,cost_PKR,provenance_tag,formula
+SFG_001,A and B,kg,50000,50505.0505050505,505.05050505050167,50505.0505050505,2525252.525252525,[DERIVED],1000*net; gross=net/(1-loss); ceil only discrete pcs
+PKG_001,A and B,pc,1000,1010.1010101010102,10.10101010101016,1011,90909.09090909091,[DERIVED],1000*net; gross=net/(1-loss); ceil only discrete pcs
+PKG_003,A and B,kg,4.0,4.123711340206186,0.12371134020618602,4.123711340206186,3711.3402061855672,[DERIVED],1000*net; gross=net/(1-loss); ceil only discrete pcs
+PKG_002,B only,pc,1000,1010.1010101010102,10.10101010101016,1011,30303.030303030304,[DERIVED],1000*net; gross=net/(1-loss); ceil only discrete pcs

@@ -1,0 +1,22 @@
+node_id,node_name,node_type,province,latitude,longitude,annual_capacity_t,status,location_confidence,provenance
+P1,Daharki Complex (Base + EnVen),PLANT,Sindh,28.04,69.68,2275000,EXISTING,Site public; coordinates approximate,REAL site; DERIVED coordinates
+IMP,Karachi Port import point (contingent),IMPORT_POINT,Sindh,24.84,66.98,300000,CONTINGENT,Port public; EFERT use of it for urea is SPECULATIVE,ASSUMED
+D1,Sukkur DC,DC,Sindh,27.72,68.82,420000,AS-IS (illustrative),SPECULATIVE,ASSUMED
+D2,Multan DC,DC,Punjab,30.2,71.47,750000,AS-IS (illustrative),SPECULATIVE,ASSUMED
+D3,Faisalabad DC,DC,Punjab,31.45,73.13,650000,AS-IS (illustrative),SPECULATIVE,ASSUMED
+D4,Sheikhupura DC,DC,Punjab,31.71,73.98,650000,AS-IS (illustrative),SPECULATIVE,ASSUMED
+D5,Sahiwal DC,DC,Punjab,30.66,73.1,650000,CANDIDATE,SPECULATIVE,ASSUMED
+D6,Nowshera DC,DC,KP,34.01,71.97,380000,CANDIDATE,SPECULATIVE,ASSUMED
+Z01,Upper Sindh,ZONE,Sindh,27.705,68.857,,DEMAND ZONE,Centroid proxied by Sukkur,DERIVED (NFDC district groups)
+Z02,Central Sindh,ZONE,Sindh,26.244,68.41,,DEMAND ZONE,Centroid proxied by Nawabshah,DERIVED (NFDC district groups)
+Z03,Lower Sindh,ZONE,Sindh,25.396,68.358,,DEMAND ZONE,Centroid proxied by Hyderabad,DERIVED (NFDC district groups)
+Z04,Rahim Yar Khan-Bahawalpur,ZONE,Punjab,29.395,71.683,,DEMAND ZONE,Centroid proxied by Bahawalpur,DERIVED (NFDC district groups)
+Z05,Vehari-Bahawalnagar,ZONE,Punjab,30.045,72.349,,DEMAND ZONE,Centroid proxied by Vehari,DERIVED (NFDC district groups)
+Z06,Multan,ZONE,Punjab,30.157,71.524,,DEMAND ZONE,Centroid proxied by Multan,DERIVED (NFDC district groups)
+Z07,DG Khan,ZONE,Punjab,30.056,70.635,,DEMAND ZONE,Centroid proxied by Dera Ghazi Khan,DERIVED (NFDC district groups)
+Z08,Sahiwal,ZONE,Punjab,30.668,73.107,,DEMAND ZONE,Centroid proxied by Sahiwal,DERIVED (NFDC district groups)
+Z09,Faisalabad,ZONE,Punjab,31.418,73.079,,DEMAND ZONE,Centroid proxied by Faisalabad,DERIVED (NFDC district groups)
+Z10,Lahore-Gujranwala,ZONE,Punjab,32.162,74.188,,DEMAND ZONE,Centroid proxied by Gujranwala,DERIVED (NFDC district groups)
+Z11,Sargodha-North Punjab,ZONE,Punjab,32.083,72.671,,DEMAND ZONE,Centroid proxied by Sargodha,DERIVED (NFDC district groups)
+Z12,Khyber Pakhtunkhwa,ZONE,KP,34.015,71.58,,DEMAND ZONE,Centroid proxied by Peshawar,DERIVED (NFDC district groups)
+Z13,Balochistan,ZONE,Balochistan,30.183,66.998,,DEMAND ZONE,Centroid proxied by Quetta,DERIVED (NFDC district groups)

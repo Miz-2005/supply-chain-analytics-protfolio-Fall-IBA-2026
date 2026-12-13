@@ -1,0 +1,4 @@
+line,component,description,uom,qty_per_tonne,unit_cost_pkr,note,bom_version,parent,parent_uom,cost_pkr_per_t,provenance
+1,SFG_001,Bulk prilled urea embedded in finished bag,kg,1000.0,50.0,Approved Milestone 2 physical BOM; 50 kg per bag,v1.0,FG_UREA_50KG,tonne (20 bags x 50 kg),50000.0,APPROVED MILESTONE 2 BOM; cost placeholders ASSUMED
+2,PKG_001,Laminated printed PP woven bag,pc,20.2020202020202,90.0,20 bags per tonne; 1% reject allowance,v1.0,FG_UREA_50KG,tonne (20 bags x 50 kg),1818.18,APPROVED MILESTONE 2 BOM; cost placeholders ASSUMED
+3,PKG_003,Stitching thread,kg,0.08247422680412371,900.0,4 g per bag; 3% scrap allowance,v1.0,FG_UREA_50KG,tonne (20 bags x 50 kg),74.23,APPROVED MILESTONE 2 BOM; cost placeholders ASSUMED

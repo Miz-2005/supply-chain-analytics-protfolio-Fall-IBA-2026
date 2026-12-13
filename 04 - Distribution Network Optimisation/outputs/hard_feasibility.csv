@@ -1,0 +1,7 @@
+scenario_id,scenario,demand_t,plant_capacity_t,hard_model_status
+S0,Base case,2349238.5786802033,2275000.0,Infeasible
+S1,Fuel +15%,2349238.5786802033,2275000.0,Infeasible
+S2,Demand +20%,2819086.294416244,2275000.0,Infeasible
+S3,"Plant outage (Daharki, 3 months)",2349238.5786802033,1706250.0,Infeasible
+S4,DC unavailable (Faisalabad),2349238.5786802033,2275000.0,Infeasible
+S5,Volume-based freight discount,2349238.5786802033,2275000.0,Infeasible

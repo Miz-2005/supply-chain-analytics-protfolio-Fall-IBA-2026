@@ -1,0 +1,10 @@
+process_input_link_id,material_id,gross_urea_t,rate,rate_uom,requirement,provenance_tag,formula
+PIL_001,RM_001,50.505050505050505,25,MMBtu/gross t,1262.6262626262626,[DERIVED],gross tonnes * rate
+PIL_002,SFG_002,50.505050505050505,0.575,t/gross t,29.040404040404038,[DERIVED],gross tonnes * rate
+PIL_003,SFG_003,50.505050505050505,0.75,t/gross t,37.878787878787875,[DERIVED],gross tonnes * rate
+PIL_004,CONS_001,50.505050505050505,0.3,kg/gross t,15.15151515151515,[DERIVED],gross tonnes * rate
+PIL_005,UTIL_001,50.505050505050505,,kWh/gross t,,[ASSUMED],TBD; no quantity inferred
+PIL_006,UTIL_002,50.505050505050505,,t/gross t,,[ASSUMED],TBD; no quantity inferred
+PIL_007,UTIL_003,50.505050505050505,,m3/gross t,,[ASSUMED],TBD; no quantity inferred
+PIL_008,UTIL_004,50.505050505050505,,m3/gross t,,[ASSUMED],TBD; no quantity inferred
+PIL_009,UTIL_005,50.505050505050505,,Nm3/gross t,,[ASSUMED],TBD; no quantity inferred

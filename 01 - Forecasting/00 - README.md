@@ -3,31 +3,31 @@
 
 ## FINAL SUBMISSION FILES
 
-##### 1. MGT353_Forecasting_M1_Mustafa_Mirza_EFERT_Data.xlsx
+##### 1. `data/MGT353_Forecasting_M1_Mustafa_Mirza_EFERT_Data.xlsx`
    Company-calibrated synthetic weekly dataset, calibration references,
    data dictionary, assumptions and supporting logs.
 
-##### 2. MGT353_Forecasting_M1_Mustafa_Mirza_EFERT_Analysis.ipynb
+##### 2. `notebooks/MGT353_Forecasting_M1_Mustafa_Mirza_EFERT_Analysis.ipynb`
    Cleaned final analysis notebook. Obsolete holdout-as-forward dashboard
    experiments and superseded stress-test cells were removed.
 
-##### 3. MGT353_Forecasting_M1_Mustafa_Mirza_EFERT_Dashboard.html
+##### 3. `dashboards/MGT353_Forecasting_M1_Mustafa_Mirza_EFERT_Dashboard.html`
    Interactive standalone dashboard export. Plotly interactivity may require
    an internet connection because the Plotly JavaScript library is loaded by CDN.
 
-##### 4. MGT353_Forecasting_M1_Mustafa_Mirza_EFERT_Dashboard.png
+##### 4. `dashboards/MGT353_Forecasting_M1_Mustafa_Mirza_EFERT_Dashboard.png`
    Exact pixel-preserving stitched screenshot of the full dashboard.
 
-##### 5. MGT353_Forecasting_M1_Mustafa_Mirza_EFERT_Executive_Memo.docx
+##### 5. `reports/MGT353_Forecasting_M1_Mustafa_Mirza_EFERT_Executive_Memo.docx`
    Maximum one-page executive memo.
 
-##### 6. MGT353_Forecasting_M1_Mustafa_Mirza_EFERT_Validation_Note.docx
+##### 6. `validation/MGT353_Forecasting_M1_Mustafa_Mirza_EFERT_Validation_Note.docx`
    Holdout integrity, leakage audit, error diagnosis and forward-refit note.
 
-##### 7. MGT353_Forecasting_M1_Mustafa_Mirza_EFERT_AI_Use_Log.xlsx
+##### 7. `validation/MGT353_Forecasting_M1_Mustafa_Mirza_EFERT_AI_Use_Log.xlsx`
    Final AI-use and human-validation record.
 
-##### 8. MGT353_Forecasting_M1_Mustafa_Mirza_EFERT_Storyboard.pptx
+##### 8. `reports/MGT353_Forecasting_M1_Mustafa_Mirza_EFERT_Storyboard.pptx`
    Six-frame decision storyboard.
 
 ## LOCKED FINAL NUMBERS

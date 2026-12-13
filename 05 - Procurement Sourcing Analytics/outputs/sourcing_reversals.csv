@@ -1,0 +1,5 @@
+parameter,base_value,changes_at,recommendation_pays_after,saving_pkr
+Import exchange-rate multiplier,1.0,1.06,True,7335688.8158741
+Local supplier price multiplier,1.0,no reversal in tested range,False,-425817037.4265442
+Late-delivery cost (x price),0.15,0.28,True,1595056.0913410187
+Supplier failure probability multiplier,1.0,no reversal in tested range,False,-33091032.831480026

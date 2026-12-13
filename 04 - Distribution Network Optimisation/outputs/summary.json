@@ -1,0 +1,35 @@
+{
+  "recommended": [
+    "D2",
+    "D3",
+    "D5",
+    "D6"
+  ],
+  "as_is": [
+    "D1",
+    "D2",
+    "D3",
+    "D4"
+  ],
+  "milp_footprint": [
+    "D2",
+    "D3",
+    "D6"
+  ],
+  "transport_lp_objective": 124656419793.88794,
+  "highs_objective": 130166405532.20343,
+  "milp_objective": 130166405532.20343,
+  "enumeration_best": "D2 D3 D6",
+  "enumeration_best_objective": 130166405532.20343,
+  "scenario_closed_dc": "D3",
+  "as_is_total": 129253952295.40071,
+  "reroute_total": 130380058216.79633,
+  "recommended_total": 130290147703.80275,
+  "milp_total": 130166405532.20346,
+  "cost_only_total": 129873411024.41975,
+  "saving_total": -1036195408.4020386,
+  "saving_allocation": -1126105921.3956146,
+  "saving_footprint": 89910512.99357605,
+  "robustness_premium": 123742171.59928894,
+  "distribution_saving_pct": 0.17563099833536067
+}

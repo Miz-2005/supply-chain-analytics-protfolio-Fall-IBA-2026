@@ -1,0 +1,2 @@
+bom_id,version,effective_from,parent_sku,production_node_id,base_config,alternate_config,status,source_or_assumption,provenance_tag
+BOM_UREA50_V1,1.0,2026-11-24,FG_UREA_50KG,PNODE_001,A,B,approved teaching model,A_DATE; A_CONFIG,[ASSUMED]

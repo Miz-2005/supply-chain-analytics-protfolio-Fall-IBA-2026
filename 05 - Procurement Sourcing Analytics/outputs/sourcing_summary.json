@@ -1,0 +1,74 @@
+{
+  "expected_asis": 8577135569.086572,
+  "expected_recommended": 8623860252.390793,
+  "expected_cheapest": 8518587012.595059,
+  "failed_suppliers": {
+    "PKG_001": "SUP-B03",
+    "CH-prill conditioner": "SUP-F01",
+    "CH-MDEA": "SUP-M02",
+    "CT-SYN": "SUP-K01"
+  },
+  "scenario": [
+    {
+      "scenario_id": "S0",
+      "scenario": "Base case",
+      "asis": 8567059808.484837,
+      "recommended": 8616186266.248955,
+      "cheapest": 8508360282.174541,
+      "best": 8508360282.174541,
+      "urea_t_at_risk_asis": 0.0,
+      "urea_t_at_risk_rec": 0.0
+    },
+    {
+      "scenario_id": "S1",
+      "scenario": "Supplier failure (largest current supplier out for 3 months)",
+      "asis": 8694689702.077179,
+      "recommended": 8715145069.005352,
+      "cheapest": 8632547467.761593,
+      "best": 8632547467.761593,
+      "urea_t_at_risk_asis": 0.0,
+      "urea_t_at_risk_rec": 0.0
+    },
+    {
+      "scenario_id": "S2",
+      "scenario": "FX +15%",
+      "asis": 9152850182.665726,
+      "recommended": 9067009527.354485,
+      "cheapest": 9200934248.581171,
+      "best": 8900595374.236279,
+      "urea_t_at_risk_asis": 0.0,
+      "urea_t_at_risk_rec": 0.0
+    },
+    {
+      "scenario_id": "S3",
+      "scenario": "Material cost +12%",
+      "asis": 9595106985.503017,
+      "recommended": 9650128618.198832,
+      "cheapest": 9529363516.035488,
+      "best": 9529363516.035488,
+      "urea_t_at_risk_asis": 0.0,
+      "urea_t_at_risk_rec": 0.0
+    },
+    {
+      "scenario_id": "S4",
+      "scenario": "Defect rate doubles",
+      "asis": 8586070444.775102,
+      "recommended": 8650513632.67263,
+      "cheapest": 8528226285.94427,
+      "best": 8528226285.94427,
+      "urea_t_at_risk_asis": 0.0,
+      "urea_t_at_risk_rec": 0.0
+    },
+    {
+      "scenario_id": "S5",
+      "scenario": "Promised lead time +25%",
+      "asis": 8688822007.357063,
+      "recommended": 8725016848.14595,
+      "cheapest": 8638560261.620693,
+      "best": 8638560261.620693,
+      "urea_t_at_risk_asis": 0.0,
+      "urea_t_at_risk_rec": 0.0
+    }
+  ],
+  "expected_saving": -46724683.30422115
+}

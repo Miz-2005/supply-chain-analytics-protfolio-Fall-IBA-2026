@@ -1,0 +1,25 @@
+site_id,site_name,location,site_type,department_id,department_name,cost_centre,provenance
+P1,Daharki Base Plant planning unit,"Sadiqabad, Punjab",PLANT,PROD,Production,CC-P1-PROD,ASSUMED planning-unit split within REAL Daharki complex; synthetic transactions
+P1,Daharki Base Plant planning unit,"Sadiqabad, Punjab",PLANT,MAINT,Maintenance,CC-P1-MAINT,ASSUMED planning-unit split within REAL Daharki complex; synthetic transactions
+P1,Daharki Base Plant planning unit,"Sadiqabad, Punjab",PLANT,BAG,Bagging and dispatch,CC-P1-BAG,ASSUMED planning-unit split within REAL Daharki complex; synthetic transactions
+P1,Daharki Base Plant planning unit,"Sadiqabad, Punjab",PLANT,TECH,Technical services and laboratory,CC-P1-TECH,ASSUMED planning-unit split within REAL Daharki complex; synthetic transactions
+P1,Daharki Base Plant planning unit,"Sadiqabad, Punjab",PLANT,HSE,"Health, safety and environment",CC-P1-HSE,ASSUMED planning-unit split within REAL Daharki complex; synthetic transactions
+P1,Daharki Base Plant planning unit,"Sadiqabad, Punjab",PLANT,PROC,Procurement,CC-P1-PROC,ASSUMED planning-unit split within REAL Daharki complex; synthetic transactions
+P2,Daharki EnVen planning unit A,"Ghotki, Sindh",PLANT,PROD,Production,CC-P2-PROD,ASSUMED planning-unit split within REAL Daharki complex; synthetic transactions
+P2,Daharki EnVen planning unit A,"Ghotki, Sindh",PLANT,MAINT,Maintenance,CC-P2-MAINT,ASSUMED planning-unit split within REAL Daharki complex; synthetic transactions
+P2,Daharki EnVen planning unit A,"Ghotki, Sindh",PLANT,BAG,Bagging and dispatch,CC-P2-BAG,ASSUMED planning-unit split within REAL Daharki complex; synthetic transactions
+P2,Daharki EnVen planning unit A,"Ghotki, Sindh",PLANT,TECH,Technical services and laboratory,CC-P2-TECH,ASSUMED planning-unit split within REAL Daharki complex; synthetic transactions
+P2,Daharki EnVen planning unit A,"Ghotki, Sindh",PLANT,HSE,"Health, safety and environment",CC-P2-HSE,ASSUMED planning-unit split within REAL Daharki complex; synthetic transactions
+P2,Daharki EnVen planning unit A,"Ghotki, Sindh",PLANT,PROC,Procurement,CC-P2-PROC,ASSUMED planning-unit split within REAL Daharki complex; synthetic transactions
+P3,Daharki EnVen planning unit B,"Karachi, Sindh",PLANT,PROD,Production,CC-P3-PROD,ASSUMED planning-unit split within REAL Daharki complex; synthetic transactions
+P3,Daharki EnVen planning unit B,"Karachi, Sindh",PLANT,MAINT,Maintenance,CC-P3-MAINT,ASSUMED planning-unit split within REAL Daharki complex; synthetic transactions
+P3,Daharki EnVen planning unit B,"Karachi, Sindh",PLANT,BAG,Bagging and dispatch,CC-P3-BAG,ASSUMED planning-unit split within REAL Daharki complex; synthetic transactions
+P3,Daharki EnVen planning unit B,"Karachi, Sindh",PLANT,TECH,Technical services and laboratory,CC-P3-TECH,ASSUMED planning-unit split within REAL Daharki complex; synthetic transactions
+P3,Daharki EnVen planning unit B,"Karachi, Sindh",PLANT,HSE,"Health, safety and environment",CC-P3-HSE,ASSUMED planning-unit split within REAL Daharki complex; synthetic transactions
+P3,Daharki EnVen planning unit B,"Karachi, Sindh",PLANT,PROC,Procurement,CC-P3-PROC,ASSUMED planning-unit split within REAL Daharki complex; synthetic transactions
+HO,Karachi Head Office / procurement,"Karachi, Sindh",OFFICE,PROD,Production,CC-HO-PROD,"REAL sites (EFERT briefing, NFDC); departments and cost centres ASSUMED"
+HO,Karachi Head Office / procurement,"Karachi, Sindh",OFFICE,MAINT,Maintenance,CC-HO-MAINT,"REAL sites (EFERT briefing, NFDC); departments and cost centres ASSUMED"
+HO,Karachi Head Office / procurement,"Karachi, Sindh",OFFICE,BAG,Bagging and dispatch,CC-HO-BAG,"REAL sites (EFERT briefing, NFDC); departments and cost centres ASSUMED"
+HO,Karachi Head Office / procurement,"Karachi, Sindh",OFFICE,TECH,Technical services and laboratory,CC-HO-TECH,"REAL sites (EFERT briefing, NFDC); departments and cost centres ASSUMED"
+HO,Karachi Head Office / procurement,"Karachi, Sindh",OFFICE,HSE,"Health, safety and environment",CC-HO-HSE,"REAL sites (EFERT briefing, NFDC); departments and cost centres ASSUMED"
+HO,Karachi Head Office / procurement,"Karachi, Sindh",OFFICE,PROC,Procurement,CC-HO-PROC,"REAL sites (EFERT briefing, NFDC); departments and cost centres ASSUMED"

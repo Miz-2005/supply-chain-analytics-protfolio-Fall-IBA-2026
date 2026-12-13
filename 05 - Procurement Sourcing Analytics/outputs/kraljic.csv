@@ -1,0 +1,8 @@
+category,spend_pkr,import_share,suppliers,crit_a,lead,top_supplier_share,supply_risk,quadrant,approach
+CATALYST,3317120929.82,1.0,3,1.0,158.83333333333334,0.6785896583011058,92.0,Strategic,"Long-term partnership, dual source where possible, joint risk plans"
+CHEMICALS,8877931135.75,0.19831223628691985,6,0.350210970464135,27.61814345991561,0.31721496877347527,27.2,Leverage,Competitive tendering and volume consolidation
+GENERAL_MRO,2344393361.11,0.07112375533428161,5,0.0,18.479985443959244,0.26628163924010917,11.9,Non-critical,"Simplify: catalogues, framework orders, fewer transactions"
+LUBRICANTS,796706309.37,0.0,3,0.0,15.72300469483568,0.6170494572695692,18.0,Non-critical,"Simplify: catalogues, framework orders, fewer transactions"
+MRO_SPARES,12451966663.33,0.5425466475292188,13,0.32294443305310644,59.22556556116846,0.47712506028434654,46.1,Leverage,Competitive tendering and volume consolidation
+PACKAGING,10660416673.64,0.12587412587412583,6,0.7482517482517482,41.80419580419581,0.41013696855876286,39.7,Leverage,Competitive tendering and volume consolidation
+SERVICES,2521873710.22,0.0,8,0.0,9.315985130111525,0.4335071114344693,12.4,Non-critical,"Simplify: catalogues, framework orders, fewer transactions"

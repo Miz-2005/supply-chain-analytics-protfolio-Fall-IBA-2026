@@ -1,0 +1,12 @@
+parameter,low_value,high_value,site_change_gain_low_pkr,site_change_gain_high_pkr,recommendation_reverses
+Service window (days),-0.25,0.25,-2826287646.472809,70191614.92510986,True
+Demand level,0.9,1.1,75203022.04490662,70313341.72070312,False
+Max share of a zone outside window,0.2,0.5,113903955.57293701,79312667.15588379,False
+Road circuity factor,1.2,1.4,58623789.5032959,115538306.7367096,False
+As-is direct share (rule),0.1,0.35,89910512.99359131,89910512.99359131,False
+Road freight rate per km,0.85,1.15,55353887.2354126,138913296.86680603,False
+Secondary freight rate,0.8,1.2,23769175.54852295,163116429.2003479,False
+Gas price,0.8,1.2,89910512.99357605,89910512.99353027,False
+Network service floor,0.86,0.95,71104037.42843628,105220034.41668701,False
+Inventory holding rate,0.67,1.33,91610760.09194946,89378043.0322876,False
+DC fixed cost,0.75,1.25,82410512.99359131,97410512.99359131,False

@@ -1,0 +1,3 @@
+plant_id,plant_name,product,nameplate_t_yr,production_capacity_t_yr,dispatch_capacity_t_month,variable_cost_pkr_t,gas_mmbtu_per_t,min_commitment_t_yr,provenance
+P1,Daharki Complex (Base + EnVen),FG_UREA_50KG,2275000,2275000,255938,45039.0,25.0,1592500,"REAL capacity (IFC E01); ASSUMED costs, dispatch limit and minimum"
+IMP,Karachi Port import point (contingent),FG_UREA_50KG,,300000,25000,153000.0,,0,DERIVED cost (S4); ASSUMED cap

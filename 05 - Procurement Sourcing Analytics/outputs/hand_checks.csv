@@ -1,0 +1,4 @@
+check,working,hand_result,model_result,unit,difference,status
+"1. Approved BOM: laminated bags for 1,000 finished bags","1,000 x gross usage per bag from BOM_UREA50_V1",1010.1010101010102,1010.1010101010102,pc,0.0,PASS
+"2. Approved BOM: stitching thread for 1,000 finished bags","1,000 x gross usage per bag from BOM_UREA50_V1",4.1237113402061,4.1237113402061,kg,0.0,PASS
+3. Supplier OTIF recomputation (SUP-O01),Mean OTIF across 519 eligible PO lines,0.7803468208092486,0.7803468208092486,share,0.0,PASS
